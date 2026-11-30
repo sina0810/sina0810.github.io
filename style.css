@@ -340,7 +340,9 @@ h2{
     background-color: #1b1b25;
     color: var(--primary-color);
     width: 100%;
-} 
+    object-fit: cover;          /* crop to fit the box instead of squishing the screenshot */
+    object-position: top;       /* keep the top of each site (its header) visible */
+}
 .project-card h3{
     padding: 18px 18px;
     
