@@ -4,6 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Profolio</title>
+    <!-- Set the theme BEFORE the page paints, so dark-mode users don't see a white flash -->
+    <script>
+        (function () {
+            var saved = null;
+            try { saved = localStorage.getItem('theme'); } catch (e) {}
+            var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            var theme = saved || (prefersDark ? 'dark' : 'light');
+            document.documentElement.setAttribute('data-theme', theme);
+        })();
+    </script>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,6 +46,10 @@
                     <span>Contact</span>
                 </a></li>
             </ul>
+            <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">
+                <i class="fa-solid fa-moon"></i>
+                <i class="fa-solid fa-sun"></i>
+            </button>
         </div>
     </nav>
 
@@ -253,5 +267,6 @@ Most recently, I served as Scrum Master and Project Manager on Kin, a full-stack
     <footer>
         <P> &copy 2026 Designed by Sina Khoshnaw</P>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>
