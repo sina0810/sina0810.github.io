@@ -189,6 +189,20 @@ nav .left a{
     background-color: var(--hero-accent);
 }
 
+/* Resume button: outlined so "See my work" stays the main button */
+#home .hero-btn-outline{
+    border: 2px solid var(--hero-text);
+    color: var(--hero-text);
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: background-color 0.2s, color 0.2s;
+}
+#home .hero-btn-outline:hover{
+    background-color: var(--hero-text);
+    color: var(--hero-bg);
+}
+
 #home .hero-link{
     color: var(--hero-text);
     font-weight: 500;
@@ -481,23 +495,23 @@ footer {
 @media(max-width: 600px){
     /* NAVBAR */
     nav{
-        padding: 0px 23px;
+        padding: 0px 16px;
     }
     nav .right a span{
         display: none;
     }
     nav .right a{
-        font-size: 22px;
-        margin: 0px 7px;
+        font-size: 20px;
+        margin: 0px 5px;
     }
     .theme-toggle{
-        width: 34px;
-        height: 34px;
-        font-size: 15px;
-        margin-left: 6px;
+        width: 32px;
+        height: 32px;
+        font-size: 14px;
+        margin-left: 4px;
     }
     nav .left a{
-        font-size: 19px;
+        font-size: 17px;
         white-space: nowrap;
     }
     /* section 1 */
